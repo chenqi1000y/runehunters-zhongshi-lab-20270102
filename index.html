@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中式传奇2 · 美术风格实验室</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #101014; overflow: hidden; }
+    #app { position: fixed; inset: 0; }
+    canvas { display: block; image-rendering: pixelated; }
+    #hud { position: fixed; left: 0; top: 0; z-index: 10; pointer-events: none; }
+    #panel {
+      position: fixed; right: 12px; top: 12px; z-index: 11;
+      width: 240px; max-height: calc(100vh - 24px); overflow-y: auto;
+      background: rgba(20,18,16,.92); border: 1px solid #4a4038;
+      border-radius: 8px; padding: 12px;
+      font: 12px/1.5 "Segoe UI", sans-serif; color: #e8dcc0;
+    }
+    #panel .sec { margin-bottom: 12px; }
+    #panel .sec > b { display: block; margin-bottom: 6px; color: #e9c878; font-size: 13px; }
+    #panel .row { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+    #panel .row span { flex: 0 0 60px; color: #c0b090; }
+    #panel input[type=range] { flex: 1; accent-color: #e9c878; }
+    #panel .val { flex: 0 0 40px; text-align: right; color: #e9c878; }
+    #panel select { flex: 1; background: #2a2520; color: #e8dcc0; border: 1px solid #4a4038; border-radius: 4px; padding: 2px 4px; }
+    #panel input[type=checkbox] { accent-color: #e9c878; }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="hud"></div>
+  <div id="panel"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
